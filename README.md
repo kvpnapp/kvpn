@@ -15,7 +15,7 @@
 
 | Платформа | Ссылка |
 |:----------|:-------|
-| Windows   | [Скачать последнюю версию](https://github.com/kvpnapp/kvpn/releases/download/latest/kVPN.exe) |
+| Windows   | [Скачать последнюю версию](https://github.com/kvpnapp/kvpn/releases/latest/download/kvpn.exe) |
 
 ## Установка
 
